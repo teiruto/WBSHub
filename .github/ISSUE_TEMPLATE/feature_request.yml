@@ -1,0 +1,26 @@
+name: 機能要望
+description: 欲しい機能や使いにくい操作の改善を提案する
+title: "[要望] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        この提案は公開されます。会社名、個人情報、実際の作業データは伏せて、例には架空のデータをお使いください。
+  - type: textarea
+    id: problem
+    attributes:
+      label: やりたいこと・困っていること
+      description: どの画面で、どんな作業をするときに困るか教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望する動き
+      description: こう操作できると助かる、という案があれば教えてください。
+  - type: textarea
+    id: context
+    attributes:
+      label: 補足
+      description: 今の回避方法や、情報を伏せた画面画像があれば追加してください。

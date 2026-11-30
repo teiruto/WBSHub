@@ -1,0 +1,39 @@
+name: バグ報告
+description: WBSHubで起きた不具合を報告する
+title: "[バグ] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        この報告は公開されます。会社名、個人情報、実際の作業データは伏せてください。再現にはサンプルや架空のデータをお使いください。
+  - type: input
+    id: version
+    attributes:
+      label: WBSHubのバージョン
+      description: 分からなければ「不明」と記入してください。
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 起きたことと期待した動き
+      placeholder: 何が起きたか、どう動くと思っていたかを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 再現手順
+      description: 一度だけ起きた場合は、直前にしていた操作を書ける範囲で教えてください。
+      placeholder: |
+        1. サンプルを開く
+        2. 進捗更新モードでガントのバーをドラッグする
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 動作環境・補足
+      description: Windowsのバージョン、エラー文、情報を伏せた画面画像など、分かるものがあれば追加してください。
