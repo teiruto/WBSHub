@@ -1,5 +1,7 @@
 # WBSHub
 
+> **開発中のプレビュー版です。** 操作や仕様は今後変更されることがあります。
+
 WBSとガントチャートを同じ行で見ながら、作業の計画と進捗を管理するWindowsアプリです。
 
 - タスクを階層に分け、計画日・実績日・担当・前提タスクを記録できます。
@@ -8,7 +10,7 @@ WBSとガントチャートを同じ行で見ながら、作業の計画と進�
 
 ## はじめる
 
-配布版は `WBSHub.exe` を起動します。ソースから起動する場合は、Windows版Python 3.13とTkinterを用意して `pythonw WBSHub.pyw` を実行します。
+[v0.1.0 プレリリース](https://github.com/teiruto/WBSHub/releases/tag/v0.1.0) の **Assets** から `WBSHub.exe` をダウンロードして起動します。実行ファイルにはコード署名がありません。ソースから起動する場合は、Windows版Python 3.13とTkinterを用意して `pythonw WBSHub.pyw` を実行します。
 
 架空のサンプルを試すには、PowerShellで次を実行します。
 
