@@ -2,7 +2,7 @@
 
 [![Windowsビルド](https://github.com/teiruto/WBSHub/actions/workflows/build-windows.yml/badge.svg?branch=main)](https://github.com/teiruto/WBSHub/actions/workflows/build-windows.yml) [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-プロジェクト管理の視点で、シンプルで直感的な操作を目指したWindows向けWBSアプリです。
+シンプルで直感的な操作が可能な、プロジェクト管理に耐えるWBSを目指しています。
 現在は開発中のプレビュー版です。
 
 ![WBSHubの画面。架空のプロジェクトのWBSとガントチャートを表示](docs/preview.png)
