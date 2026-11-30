@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+build/
+dist/
+*.spec
+*.log
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.wbshub
