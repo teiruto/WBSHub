@@ -6,7 +6,7 @@ WBSとガントチャートを同じ行で見ながら、作業の計画と進�
 
 ![WBSHubの画面。架空の在庫管理システム刷新サンプルのWBSとガントチャートを表示](docs/preview.png)
 
-ガントのバーをドラッグして進捗を更新する様子を、[17秒の操作動画（無音）](https://github.com/teiruto/WBSHub/releases/download/v0.1.0/WBSHub-progress-demo.mp4)で確認できます。
+ガントのバーをドラッグすると、進捗率と進捗線がその場で変わります。[操作デモ（17秒・無音）](https://github.com/teiruto/WBSHub/releases/download/v0.1.0/WBSHub-progress-demo.mp4)
 
 - タスクを階層に分け、計画日・実績日・担当・前提タスクを記録できます。
 - 遅延や前提の問題を確認し、リスクと対応方針をタスクに紐づけられます。
