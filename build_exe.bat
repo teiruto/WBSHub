@@ -11,7 +11,7 @@ if errorlevel 1 (
 )
 
 python -m PyInstaller --noconfirm --clean --onefile --windowed ^
-    --name WBSHub --add-data "wbshub/schema.sql;wbshub" --add-data "LICENSE;." WBSHub.pyw
+    --name WBSHub --version-file windows_version_info.txt --add-data "wbshub/schema.sql;wbshub" --add-data "LICENSE;." WBSHub.pyw
 set "BUILD_EXIT=%ERRORLEVEL%"
 
 popd

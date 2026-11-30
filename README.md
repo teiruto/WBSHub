@@ -1,32 +1,27 @@
 # WBSHub
 
-> **開発中のプレビュー版です。** 操作や仕様は今後変更されることがあります。
+プロジェクト管理の視点で、シンプルで直感的な操作を目指したWindows向けWBSアプリです。WBSとガントチャートを同じ行で表示します。現在は開発中のプレビュー版です。
 
-プロジェクト管理目線で、シンプルかつ直感的に使いやすいWBS。を目指したWindowsアプリです。
+![WBSHubの画面。架空のプロジェクトのWBSとガントチャートを表示](docs/preview.png)
 
-![WBSHubの画面。架空の在庫管理システム刷新サンプルのWBSとガントチャートを表示](docs/preview.png)
-
-数値の入力以外に、ガントチャートのバーをドラッグで進捗率と進捗線が動的に更新できます。
+進捗率は数値入力に加え、ガントチャートのバーをドラッグして更新できます。ドラッグ中は進捗率と進捗線がその場で変わります。
 
 https://github.com/user-attachments/assets/0db885c0-3405-4f68-b7b0-8d029597b59a
 
 - タスクを階層に分け、計画日・実績日・担当・前提タスクを記録できます。
 - 遅延や前提の問題を確認し、リスクと対応方針をタスクに紐づけられます。
-- `.xlsx` の作業表を取り込み、Excel・CSV・印刷用HTMLへ出力できます。　※検討中
+- `.xlsx` の作業表を取り込み、Excel・CSV・印刷用HTMLへ出力できます（仕様は検討中）。
 
 ## はじめる
 
-[v0.1.0 プレリリース](https://github.com/teiruto/WBSHub/releases/tag/v0.1.0) の **Assets** から `WBSHub.exe` をダウンロードして起動します。実行ファイルにはコード署名がありません。ソースから起動する場合は、Windows版Python 3.13とTkinterを用意して `pythonw WBSHub.pyw` を実行します。
+[プレリリースの配布ページ](https://github.com/teiruto/WBSHub/releases/tag/v0.1.0)から `WBSHub.exe` をダウンロードして起動します。
 
-架空のサンプルを試すには、PowerShellで次を実行します。
+サンプルの起動方法、データの保存場所、ソースからの起動・ビルド手順は[使い方](docs/使い方.md)をご覧ください。
 
-```powershell
-.\WBSHub.exe --demo --home "$env:TEMP\WBSHub-demo"
-```
+## フィードバック
 
-初期設定では、作業データを `%LOCALAPPDATA%\WBSHub\data` に保存します。別のPCに移す場合は、「ファイル」メニューで `.wbshub` ファイルに保存します。
-
-詳しい操作とビルド手順は [使い方](docs/使い方.md) をご覧ください。
+- [バグを報告する](https://github.com/teiruto/WBSHub/issues/new?template=bug_report.yml)
+- [機能を要望する](https://github.com/teiruto/WBSHub/issues/new?template=feature_request.yml)
 
 ## ライセンス
 
