@@ -29,6 +29,17 @@ jobs:
         shell: cmd
         run: call build_exe.bat
 
+      - name: Verify executable metadata
+        shell: pwsh
+        run: |
+          $info = (Get-Item -LiteralPath dist/WBSHub.exe).VersionInfo
+          if ($info.ProductName -ne 'WBSHub' -or
+              $info.ProductVersion -notmatch '^\d+\.\d+\.\d+\.\d+$' -or
+              $info.FileVersion -ne $info.ProductVersion) {
+            throw 'WBSHub executable has missing or inconsistent version metadata.'
+          }
+
+
       - name: Upload unsigned build
         id: unsigned
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
