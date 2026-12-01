@@ -26,6 +26,8 @@ https://github.com/user-attachments/assets/0db885c0-3405-4f68-b7b0-8d029597b59a
 
 ## はじめ方
 
+### exeから起動する
+
 [プレリリースの配布ページ](https://github.com/teiruto/WBSHub/releases/tag/v0.1.0)から `WBSHub.exe` をダウンロードして起動します。
 
 ### ソースから起動する
